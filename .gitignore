@@ -1,0 +1,8 @@
+myenv/
+.myenv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+.vscode
+.lock
